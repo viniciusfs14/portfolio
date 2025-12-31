@@ -205,3 +205,27 @@ header {
         font-size: 35px;
     }
 }
+
+/* Configuração do Efeito Matrix */
+canvas#matrix {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0; /* Fica no fundo */
+    opacity: 0.3; /* Deixa meio transparente para não brigar com o texto */
+}
+
+/* Importante: O conteúdo (texto) tem que ficar na frente */
+.hero-content {
+    position: relative;
+    z-index: 1; /* Garante que o texto fique na frente da chuva */
+}
+
+/* Ajuste na Hero para aceitar o posicionamento absoluto */
+.hero {
+    position: relative;
+    overflow: hidden; /* Impede que o canvas vaze se for grande demais */
+    background: #000; /* Fundo preto puro fica melhor */
+}
